@@ -1,7 +1,5 @@
 ---
 
-### Wiki Page 3 — `Testing Table`
-
 # Test Strategy & Case Results
 
 | Test ID | Requirement | Test Action | Expected Result | Pass/Fail Criteria |
